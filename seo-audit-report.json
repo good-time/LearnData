@@ -1,0 +1,362 @@
+{
+  "totalFiles": 40,
+  "checkedFiles": 40,
+  "issues": [
+    {
+      "file": "_posts/2024-03-01-blog_example.md",
+      "frontmatter": {
+        "title": "博客文章样例",
+        "date": "2024-03-01T00:00:00.000Z",
+        "category": [
+          "使用指南"
+        ],
+        "tag": [
+          "页面配置",
+          "使用指南"
+        ],
+        "sticky": true,
+        "star": true,
+        "order": -1
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「博客文章样例」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    },
+    {
+      "file": "_posts/2024-03-02-blog_example2.md",
+      "frontmatter": {
+        "title": "博客文章样例 2",
+        "date": "2024-03-02T00:00:00.000Z",
+        "category": [
+          "工具"
+        ],
+        "tag": [
+          "页面配置",
+          "使用指南"
+        ],
+        "order": -1
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「博客文章样例 2」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    },
+    {
+      "file": "apps/encrypt03.md",
+      "frontmatter": {
+        "article": false,
+        "title": "加密页面",
+        "icon": "mdi:encryption",
+        "order": 1
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「加密页面」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    },
+    {
+      "file": "apps/topic/README.md",
+      "frontmatter": {
+        "article": false,
+        "index": false,
+        "title": "专题示例",
+        "icon": "fa6-solid:icons"
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「专题示例」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    },
+    {
+      "file": "apps/topic/topic01.md",
+      "frontmatter": {
+        "article": false,
+        "title": "专题文章1",
+        "order": 1
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「专题文章1」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    },
+    {
+      "file": "apps/topic/topic02anytitle.md",
+      "frontmatter": {
+        "article": false,
+        "title": "专题文章2",
+        "order": 2
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「专题文章2」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    },
+    {
+      "file": "code/Vue.md",
+      "frontmatter": {
+        "article": false,
+        "title": "Vue",
+        "icon": "fa6-brands:vuejs",
+        "order": 2
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「Vue」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    },
+    {
+      "file": "deploy/MySQL.md",
+      "frontmatter": {
+        "article": false,
+        "title": "数据库管理",
+        "icon": "fa6-solid:database",
+        "order": 3
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「数据库管理」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    },
+    {
+      "file": "deploy/VPS.md",
+      "frontmatter": {
+        "article": false,
+        "title": "服务器 VPS",
+        "icon": "fa6-brands:ioxhost",
+        "order": 3
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「服务器 VPS」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    },
+    {
+      "file": "encrypt/README.md",
+      "frontmatter": {
+        "title": "加密",
+        "date": "2025-01-24T00:00:00.000Z",
+        "category": [
+          "使用指南"
+        ],
+        "tag": [
+          "页面配置",
+          "使用指南"
+        ],
+        "sticky": true,
+        "star": true,
+        "order": -1
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「加密」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    },
+    {
+      "file": "encrypt/encrypt01.md",
+      "frontmatter": {
+        "title": "加密 1",
+        "date": "2025-01-24T00:00:00.000Z",
+        "category": [
+          "使用指南"
+        ],
+        "tag": [
+          "页面配置",
+          "使用指南"
+        ],
+        "sticky": true,
+        "star": true,
+        "order": -1
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「加密 1」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    },
+    {
+      "file": "encrypt/encrypt02.md",
+      "frontmatter": {
+        "title": "加密 2",
+        "date": "2025-01-24T00:00:00.000Z",
+        "category": [
+          "使用指南"
+        ],
+        "tag": [
+          "页面配置",
+          "使用指南"
+        ],
+        "sticky": true,
+        "star": true,
+        "order": -1
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「加密 2」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    },
+    {
+      "file": "intro.md",
+      "frontmatter": {
+        "article": false,
+        "title": "个人介绍",
+        "icon": "fa6-solid:circle-nodes"
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "field": "description",
+          "message": "缺少必填字段 description"
+        }
+      ],
+      "score": 60,
+      "suggestions": [
+        {
+          "field": "description",
+          "current": null,
+          "suggested": "为「个人介绍」撰写一个120-160字符的吸引人的描述"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "missingDescription": 13,
+    "shortDescription": 0,
+    "longDescription": 0,
+    "templateDescription": 0,
+    "missingTitle": 0,
+    "needsShortTitle": 0,
+    "perfect": 27
+  }
+}
