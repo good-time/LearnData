@@ -24,7 +24,10 @@ jobs:
         run: |
           COUNT=$(node -e "console.log(require('./seo-audit-report.json').issues.length)")
           echo "count=$COUNT" >> $GITHUB_OUTPUT
-          [ "$COUNT" -gt 0 ] && echo "has_issues=true" >> $GITHUB_OUTPUT
+          if [ "$COUNT" -gt 0 ]; then
+            echo "has_issues=true" >> $GITHUB_OUTPUT
+            git add -f seo-audit-report.json
+          fi
       - name: Open PR with report
         if: steps.check.outputs.has_issues == 'true'
         uses: peter-evans/create-pull-request@v7
@@ -36,4 +39,3 @@ jobs:
           body: |
             自动审计发现 ${{ steps.check.outputs.count }} 个 frontmatter 问题。
             详见 `seo-audit-report.json`。不自动修复，人工确认后再合并。
-          add-paths: seo-audit-report.json
