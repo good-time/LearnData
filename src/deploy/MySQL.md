@@ -3,6 +3,7 @@ article: false
 title: 数据库管理
 icon: fa6-solid:database
 order: 3
+description: 本机 MySQL 每次开机都要手动启动很烦？这篇记录 Windows 下 MySQL 与 phpMyAdmin 的日常管理和故障处理，含服务启动步骤与常见问题，适合自己搭过数据库又常踩坑的人。
 ---
 
 我的数据库是通过 MySQL 和 phpMyAdmin 进行管理的。本页面将记录遇到的日常问题及其解决办法。

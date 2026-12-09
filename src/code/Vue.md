@@ -3,6 +3,7 @@ article: false
 title: Vue
 icon: fa6-brands:vuejs
 order: 2
+description: Vue 的 mounted 和 props 到底怎么用？这篇笔记把生命周期钩子和组件传值讲到能上手的程度，配合 data、el、ref 的区别说明，适合刚入门 Vue、想补基础概念的前端学习者。
 ---
 
 ## 基础知识

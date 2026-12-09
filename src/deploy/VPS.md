@@ -3,6 +3,7 @@ article: false
 title: 服务器 VPS
 icon: fa6-brands:ioxhost
 order: 3
+description: 新服务器装环境总被包管理器卡住？VPS 笔记从 npm、yarn、pnpm 到国内镜像逐一梳理安装方式，帮你在部署应用前把工具链备齐，适合第一次配置云主机的人按步骤操作。
 ---
 
 ## 环境部署

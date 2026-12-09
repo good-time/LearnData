@@ -2,6 +2,7 @@
 article: false
 title: 个人介绍
 icon: fa6-solid:circle-nodes
+description: 一个迷信新工具、坚持自我批评的广告人是怎么写的？个人介绍用短句交代作者背景与开放态度，是 LearnData 模板的默认首页样例，适合替换成你自己的开场白。
 ---
 
 互联网广告人，

@@ -113,14 +113,12 @@ export default hopeTheme(
         "迷信新工具，热衷于研究开源软件、心理学理论，定期分享探索成果",
       intro: "/intro.html",
       medias: {
-        GitHub: "https://github.com/rockbenben",
-        Zhihu: "https://www.zhihu.com/people/qingwhat",
-        少数派: {
-          icon: "https://newzone.top/icons/sspai.svg",
-          link: "https://sspai.com/u/zqj05i4v/posts",
-        },
-        Wechat: "https://img.newzone.top/wechat.svg",
-        Email: "mailto:learndata@newzone.top",
+        GitHub: "https://github.com/good-time",
+        // Zhihu: "https://www.zhihu.com/people/your-id",
+        // 少数派 / Wechat / Email: 原作者个人资源已移除，按需填入你自己的
+        // 少数派: { icon: "...", link: "..." },
+        // Wechat: "...",
+        // Email: "mailto:you@example.com",
         Discord: "https://discord.gg/PZTQfJ4GjX",
         RSS: "/rss.xml",
       },
