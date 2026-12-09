@@ -5,10 +5,10 @@ import sidebar from "./sidebar.js";
 export default hopeTheme(
   {
     // 主题选项：https://theme-hope.vuejs.press/zh/config/theme/layout.html
-    hostname: "https://newzone.top",
+    hostname: "https://good-time.github.io/LearnData/",
     author: {
       name: "LearnData",
-      url: "https://newzone.top",
+      url: "https://good-time.github.io/LearnData/",
     },
 
     // 现代浏览器优先用朱砂色 SVG，老浏览器自动 fallback 到 /favicon.ico
@@ -179,7 +179,7 @@ export default hopeTheme(
         /*
       // 在本地运行 `pnpm docs:dev` 并使用非 localhost 域名时，容易出现 403 错误，移除本部分即可解决
       provider: "Waline",
-      serverURL: "https://waline.newzone.top",
+      // serverURL: "https://waline.newzone.top",  // disabled: no own Waline instance,
       reaction: [
         "https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-y/twemoji/13.1.0/72x72/1f44d.png",
         "https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-y/twemoji/13.1.0/72x72/1f44f.png",
