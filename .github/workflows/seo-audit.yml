@@ -1,0 +1,39 @@
+name: seo audit
+
+on:
+  schedule:
+    - cron: "30 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/setup@v3
+        with:
+          runtime: node@24
+      - name: Run audit
+        run: pnpm seo:audit
+      - name: Check issues
+        id: check
+        run: |
+          COUNT=$(node -e "console.log(require('./seo-audit-report.json').issues.length)")
+          echo "count=$COUNT" >> $GITHUB_OUTPUT
+          [ "$COUNT" -gt 0 ] && echo "has_issues=true" >> $GITHUB_OUTPUT
+      - name: Open PR with report
+        if: steps.check.outputs.has_issues == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: seo-audit-report
+          delete-branch: true
+          commit-message: "chore: seo audit report (${{ steps.check.outputs.count }} issues)"
+          title: "SEO audit: ${{ steps.check.outputs.count }} issues"
+          body: |
+            自动审计发现 ${{ steps.check.outputs.count }} 个 frontmatter 问题。
+            详见 `seo-audit-report.json`。不自动修复，人工确认后再合并。
+          add-paths: seo-audit-report.json
