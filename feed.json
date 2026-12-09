@@ -10,10 +10,10 @@
       "title": "博客文章样例 2",
       "url": "https://good-time.github.io/LearnData/LearnData/posts/2024-03-02-blog_example2.html",
       "id": "https://good-time.github.io/LearnData/LearnData/posts/2024-03-02-blog_example2.html",
-      "summary": "博客文章内容，支持 Markdown 和 HTML 语言。",
+      "summary": "第二篇博客样例和第一篇有什么不同？这篇用更精简的 frontmatter 加上 order 排序，演示博客文章如何控制展示顺序，适合想快速排布文章列表的作者照着调整。",
       "content_html": "<p>博客文章内容，支持 Markdown 和 HTML 语言。</p>\n",
       "date_published": "2024-03-02T00:00:00.000Z",
-      "date_modified": "2026-01-09T09:50:34.000Z",
+      "date_modified": "2026-12-09T09:17:19.000Z",
       "authors": [],
       "tags": [
         "工具"
@@ -23,10 +23,10 @@
       "title": "博客文章样例",
       "url": "https://good-time.github.io/LearnData/LearnData/posts/2024-03-01-blog_example.html",
       "id": "https://good-time.github.io/LearnData/LearnData/posts/2024-03-01-blog_example.html",
-      "summary": "博客文章内容，支持 Markdown 和 HTML 语言。",
+      "summary": "博客文章的 frontmatter 到底有哪些字段？博客文章样例给出标题、日期、分类、标签的完整写法，适合第一次用 VuePress 写文章、想复制模板就开写的读者。",
       "content_html": "<p>博客文章内容，支持 Markdown 和 HTML 语言。</p>\n",
       "date_published": "2024-03-01T00:00:00.000Z",
-      "date_modified": "2026-01-09T09:50:34.000Z",
+      "date_modified": "2026-12-09T09:17:19.000Z",
       "authors": [],
       "tags": [
         "使用指南"

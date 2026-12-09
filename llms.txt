@@ -8,11 +8,11 @@
 - [必备应用](https://good-time.github.io/LearnData/apps/Applist.html) - 正在寻找好用的Windows软件？这份必备应用清单为你精心筛选了从知识管理到设计开发的各类工具。无论你是效率达人还是开发者，都能在这里找到优化工作流的最佳选择。
 - [Chrome 扩展](https://good-time.github.io/LearnData/apps/Chrome.html) - 想提升Chrome使用效率？这份超强扩展清单，帮你一站式解决标签页管理、网页监控、图片视频下载等需求。精选多款实用插件，全面优化你的浏览体验与工作流。
 - [平面设计](https://good-time.github.io/LearnData/apps/design.html) - 想提升设计效率？本文为你精选多款设计利器：从Excalidraw等电子白板，到Eagle图片管理，再到海量免费可商用字体。一站式解决你的设计灵感与工具需求。
-- [加密页面](https://good-time.github.io/LearnData/apps/encrypt03.html) - 加密样例页面
+- [加密页面](https://good-time.github.io/LearnData/apps/encrypt03.html) - 加密页面怎么设才既保护内容又不影响阅读？这是 LearnData 的加密样例页，演示用 frontmatter 与插件配置给单篇笔记加访问密码，适合想给知识库部分内容加一道门槛的读者。
 - [开源工具](https://good-time.github.io/LearnData/apps/toolbox.html) - 探索强大的开源工具宝库！本清单精选了Whisper语音识别、CodeFormer图像修复、AutoCut视频剪辑等效率神器。无论你是否是开发者，都能在这里找到提升生产力的解决方案。
-- [专题示例](https://good-time.github.io/LearnData/apps/topic/) - 如果想形成专题文章，并想使用独立侧边栏，则参考本目录使用专题文章。
-- [专题文章1](https://good-time.github.io/LearnData/apps/topic/topic01.html) - 不建议过度囤积婴儿用品，尤其是尿不湿和奶粉。虽然有时会有吸引人的优惠，但我们必须记住，新生儿的成长速度惊人。今天合适的尿不湿尺寸，明天可能就小了。我还记得，老婆的朋友曾大量储备尿不湿，结果没用完。...
-- [专题文章2](https://good-time.github.io/LearnData/apps/topic/topic02anytitle.html) - 原本想着带娃就是阿姨带着我待着。但真正开始后，为了让娃不近视，每天都需要带娃外出。
+- [专题示例](https://good-time.github.io/LearnData/apps/topic/) - 想把散落的长文按主题归拢成独立手册？专题示例说明如何用独立侧边栏和目录路径组织专题文章，避免所有笔记堆在同一棵树里，适合需要分主题沉淀系列内容的知识库作者参考。
+- [专题文章1](https://good-time.github.io/LearnData/apps/topic/topic01.html) - 育儿用品到底该不该提前囤？专题文章1用尿不湿和奶粉的真实经历说明过度囤货的浪费，并给出新生儿家庭采购清单的判断思路，适合准父母和正在整理育儿笔记的读者。
+- [专题文章2](https://good-time.github.io/LearnData/apps/topic/topic02anytitle.html) - 带娃出门总怕近视、装备杂乱怎么办？专题文章2记录每天外出遛娃的实操装备与日常注意，从渔夫帽到录音笔逐项说明，适合想建立低屏幕育儿节奏的家庭直接照抄。
 - [LearnData开源笔记博客](https://good-time.github.io/LearnData/blog.html) - 欢迎访问LearnData博客，一个专注自我提升的知识分享平台。探索开源工具、效率方法与心理学，与我一同学习、实践、成长。盛年不重来，让我们即刻开始！
 - [Coding](https://good-time.github.io/LearnData/code/) - 想入门编程或提升技能？这份指南为你规划全栈学习路径：从Vue/React前端到Node.js后端，再到AutoHotkey自动化脚本。精选实用IDE与在线编辑器推荐，助你构建完整技术栈。
 - [AutoHotkey](https://good-time.github.io/LearnData/code/AutoHotkey.html) - 想让Windows操作更高效？本文从基础语法到热键设置，详解AutoHotkey核心应用。提供丰富实战脚本样例，助你轻松实现程序速启、弹窗控制等自动化操作，大幅提升工作效率。
@@ -22,25 +22,25 @@
 - [Markdown](https://good-time.github.io/LearnData/code/Markdown.html) - 想提升Markdown技能？本篇技巧指南教你玩转图片尺寸调整、脚注引用，并解决代码块自动换行、整段删除线等常见排版难题，让你的文档更专业、更美观。
 - [Python](https://good-time.github.io/LearnData/code/Python.html) - Python3实用学习备忘录。涵盖基础语法、常用模块、数据结构、字符串操作，及Lambda函数等进阶用法。无论初学入门还是快速查阅，助你高效掌握核心知识。
 - [正则表达式](https://good-time.github.io/LearnData/code/Regex.html) - 正则表达式快速入门指南。汇总字符匹配、前后查找等核心语法与高频替换技巧。附带元字符速查表与分组说明，通过实战案例助你轻松掌握正则。
-- [Vue](https://good-time.github.io/LearnData/code/Vue.html) - mounted 是生命周期函数，自动执行。
+- [Vue](https://good-time.github.io/LearnData/code/Vue.html) - Vue 的 mounted 和 props 到底怎么用？这篇笔记把生命周期钩子和组件传值讲到能上手的程度，配合 data、el、ref 的区别说明，适合刚入门 Vue、想补基础概念的前端学习者。
 - [每日仪式](https://good-time.github.io/LearnData/DailyRoutine.html) - 想养成改变生活的良好习惯？探索这套每日仪式：从5AM Club的晨间方案，到GTD时间管理，再到自我监控。学习如何通过固定流程，实现高效的自我提升。
 - [Cloudflare](https://good-time.github.io/LearnData/deploy/Cloudflare.html) - 释放Cloudflare的强大功能！本指南教你加速网站访问，并提供页面优化的实用技巧，如设置缓存和使用Zaraz。更有进阶的Workers反向代理教程，助你全面掌控网站部署与性能。
 - [云计算服务](https://good-time.github.io/LearnData/deploy/CloudServices.html) - 如何优化网站性能与部署？本篇云计算服务指南，探讨CDN在静态文件托管、图床和全站加速中的应用。同时分享Vercel、Cloudflare Tunnel等第三方服务的部署经验与避坑技巧。
 - [域名 DNS 托管](https://good-time.github.io/LearnData/deploy/DNS.html) - 如何优化域名DNS解析？分享阿里云与Cloudflare托管实践，对比国内访问速度与备案流程。探讨NS记录设置与DNS迁移技巧，助你为网站选择稳定高效的解析方案。
 - [GitHub](https://good-time.github.io/LearnData/deploy/GitHub.html) - 想全面掌握GitHub高级玩法？本指南深入讲解Actions自动化工作流，从Secrets管理到Dependabot。更有Git Commit规范、分支管理及常见问题解决方案，助你成为GitHub高手。
-- [数据库管理](https://good-time.github.io/LearnData/deploy/MySQL.html) - 我的数据库是通过 MySQL 和 phpMyAdmin 进行管理的。本页面将记录遇到的日常问题及其解决办法。
+- [数据库管理](https://good-time.github.io/LearnData/deploy/MySQL.html) - 本机 MySQL 每次开机都要手动启动很烦？这篇记录 Windows 下 MySQL 与 phpMyAdmin 的日常管理和故障处理，含服务启动步骤与常见问题，适合自己搭过数据库又常踩坑的人。
 - [静态部署](https://good-time.github.io/LearnData/deploy/Static.html) - 静态网站部署全解析。对比主流静态资源库与Vercel等平台，提供GitHub Actions自动同步FTP、OSS实战教程，助你选择并实施高效部署策略。
-- [服务器 VPS](https://good-time.github.io/LearnData/deploy/VPS.html) - 部署应用前，为服务器配置好包管理工具，以便节省部署时间。主流的前端包管理工具有 npm、yarn、pnpm、以及国内的镜像 cnpm、tyarn 等，这些包管理器都是基于 nodejs。
-- [加密](https://good-time.github.io/LearnData/encrypt/) - 加密内容，支持 Markdown 和 HTML 语言。
-- [加密 1](https://good-time.github.io/LearnData/encrypt/encrypt01.html) - 加密内容，支持 Markdown 和 HTML 语言。
-- [加密 2](https://good-time.github.io/LearnData/encrypt/encrypt02.html) - 加密内容，支持 Markdown 和 HTML 语言。
+- [服务器 VPS](https://good-time.github.io/LearnData/deploy/VPS.html) - 新服务器装环境总被包管理器卡住？VPS 笔记从 npm、yarn、pnpm 到国内镜像逐一梳理安装方式，帮你在部署应用前把工具链备齐，适合第一次配置云主机的人按步骤操作。
+- [加密](https://good-time.github.io/LearnData/encrypt/) - 加密目录该怎么组织才不乱？加密示例页汇总多个加密笔记的配置方式，从标题到标签逐项标注，适合准备把敏感内容集中管理并为访客设置访问口令的知识库作者。
+- [加密 1](https://good-time.github.io/LearnData/encrypt/encrypt01.html) - 给笔记加密一定要改很多配置吗？加密 1 演示最简 frontmatter 写法，包含标题、日期、分类与标签的完整示例，适合想快速试通页面加密功能又不想读长文档的读者。
+- [加密 2](https://good-time.github.io/LearnData/encrypt/encrypt02.html) - 加密页面能不能同时保留分类和标签？加密 2 用完整 frontmatter 示例说明如何在加密状态下维持导航结构，适合已经试过基础加密、想进一步规范元数据的使用者。
 - [网购攻略](https://good-time.github.io/LearnData/family/Coupon.html) - 网购如何省钱？这份超全攻略带你玩转淘宝、拼多多、京东、1688等主流电商平台。从大额优惠券、购物返利到挖掘品牌代工厂，助你成为真正的省钱达人，避开消费陷阱。
 - [健康饮食](https://good-time.github.io/LearnData/family/Diet.html) - 科学饮食全攻略！从调整进食顺序、培养良好习惯，到分享零食饮料选择和冷泡燕麦做法。更有源自《程序员延寿指南》的健康理论和21天减肥食谱，助你吃出健康好身材。
 - [个人记录](https://good-time.github.io/LearnData/family/Life.html) - 实用生活经验分享。涵盖个人护理（理发、穿搭）、家居妙用（铷磁铁、固定器），及玻璃自爆处理、网线更换等琐事。一系列经过实践检验的小窍门，助你轻松应对日常。
 - [健身计划](https://good-time.github.io/LearnData/Fitness.html) - 想找个适合自己的健身计划？本文提供从饮食到室内健身的全方位指南。探索K歌减肥、比目鱼肌俯卧撑等新奇方法，了解靶心率与间歇性断食理论，科学健身，高效塑形！
-- [个人介绍](https://good-time.github.io/LearnData/intro.html) - 互联网广告人，
-- [博客文章样例](https://good-time.github.io/LearnData/posts/2024-03-01-blog_example.html) - 博客文章内容，支持 Markdown 和 HTML 语言。
-- [博客文章样例 2](https://good-time.github.io/LearnData/posts/2024-03-02-blog_example2.html) - 博客文章内容，支持 Markdown 和 HTML 语言。
+- [个人介绍](https://good-time.github.io/LearnData/intro.html) - 一个迷信新工具、坚持自我批评的广告人是怎么写的？个人介绍用短句交代作者背景与开放态度，是 LearnData 模板的默认首页样例，适合替换成你自己的开场白。
+- [博客文章样例](https://good-time.github.io/LearnData/posts/2024-03-01-blog_example.html) - 博客文章的 frontmatter 到底有哪些字段？博客文章样例给出标题、日期、分类、标签的完整写法，适合第一次用 VuePress 写文章、想复制模板就开写的读者。
+- [博客文章样例 2](https://good-time.github.io/LearnData/posts/2024-03-02-blog_example2.html) - 第二篇博客样例和第一篇有什么不同？这篇用更精简的 frontmatter 加上 order 排序，演示博客文章如何控制展示顺序，适合想快速排布文章列表的作者照着调整。
 - [The 5 AM Club](https://good-time.github.io/LearnData/reading/#/0_效率与习惯/The_5_AM_Club) - 早上 5 点 - 8 点，专注做 Personal Project，比如读书、考证、写作和你特别想做的事情。
 - [吃掉那只青蛙](https://good-time.github.io/LearnData/reading/#/0_效率与习惯/吃掉那只青蛙) - 《吃掉那只青蛙》的核心是每天先完成重要的工作、吃掉丑陋的青蛙。
 - [福格行为模型](https://good-time.github.io/LearnData/reading/#/0_效率与习惯/福格行为模型) - 《福格行为模型》是习惯养成的行为设计学。明确你的愿望或成果，然后尽可能多的罗列行为，最后找到适合你的黄金行为。习惯从微小的行动开始，比如：开煤气灶 - 烧开水 - 煮粥 - 早餐。
